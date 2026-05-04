@@ -3,7 +3,7 @@ import axios from "axios";
 const AUTH_TOKEN_KEY = "cloudnotes_auth_token";
 
 export const api = axios.create({
-	baseURL: process.env.REACT_APP_API_BASE_URL || "http://localhost:3001",
+	baseURL: "https://aws-cloudnote-backend.onrender.com",
 	withCredentials: true,
 });
 
